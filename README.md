@@ -55,6 +55,29 @@ tmp/
 - AI 生图必须记录模型、许可证、prompt、seed、日期。
 - 免费 AI 输出只能作为方向稿；logo / 商业宣传图需要人工复核、矢量整理和商标检索。
 
+## 按项目类型使用
+
+| 项目类型 | 推荐资产 | 直接采用 |
+| --- | --- | --- |
+| CLI / statusline / switcher | README SVG 流程图、VHS 终端 demo、短命令截图 | `assets/readme/*.svg` + `demo.tape` |
+| Codex / Claude Code skill | 目录结构图、触发场景图、安装一行命令卡片 | SVG 或 Satori 生成 banner |
+| MCP server | tool surface 图、请求流图、配置示例图 | D2 / draw.io 源文件 + 预导出 SVG |
+| Registry / docs repo | 分类地图、仓库矩阵、资料来源表 | 手写 SVG + Markdown 表格 |
+| Logo / banner 方向稿 | AI draft + 人工矢量重绘 | 记录 prompt、模型、许可证和日期 |
+
+最小落地方式：
+
+```bash
+mkdir -p assets/readme assets/source docs scripts tmp/readme-images
+cp /path/to/images/scripts/export-svg.sh scripts/export-svg.sh
+```
+
+然后在 README 中引用：
+
+```md
+![Overview](assets/readme/overview.svg)
+```
+
 ## 文档
 
 - [工具总览](docs/tool-catalog.md)
@@ -109,4 +132,3 @@ P2：
 - 模型权重许可证
 - 输出图片使用权
 - 第三方素材、人物、品牌、字体、商标风险
-
