@@ -80,14 +80,22 @@ cp /path/to/images/scripts/export-svg.sh scripts/export-svg.sh
 
 ## 文档
 
+- [文档索引与阅读顺序](docs/README.md)
 - [工具总览](docs/tool-catalog.md)
 - [本地 AI 生图](docs/local-ai.md)
 - [云端 AI 生图与免费额度](docs/cloud-services.md)
 - [README 配图工作流](docs/readme-assets-workflow.md)
 - [许可与商用检查清单](docs/licensing-checklist.md)
 - [资料来源](docs/sources.md)
+- [资产目录规则](assets/README.md)
 
 ## 本地脚本
+
+一键检查 Shell 语法、SVG 合法性、Git 差异和临时目录边界：
+
+```bash
+bash scripts/validate.sh
+```
 
 把 SVG 批量导出为 PNG 预览：
 
@@ -132,3 +140,7 @@ P2：
 - 模型权重许可证
 - 输出图片使用权
 - 第三方素材、人物、品牌、字体、商标风险
+
+## 许可证
+
+仓库自有代码和文档采用 [Apache License 2.0](LICENSE)。第三方工具、模型权重和生成资产仍需分别遵循各自许可证；仓库许可证不会覆盖这些外部权利。
